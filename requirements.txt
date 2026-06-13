@@ -1,0 +1,30 @@
+# Core ML
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+xgboost>=2.0
+pandas>=2.0
+
+# Embeddings (frozen, strong)
+sentence-transformers>=2.6
+torch>=2.0
+
+# Data access (HuggingFace datasets-server / hub)
+datasets>=2.18
+huggingface-hub>=0.22
+requests>=2.31
+
+# IRT (optional — only if we ever want a proper Rasch fit; default target is logit(p))
+# py-irt>=0.6
+
+# Serving sidecar (drop-in for PoCW)
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.0
+
+# Plots (white background, publication-style)
+matplotlib>=3.8
+seaborn>=0.13
+
+# LLM branch (local Ollama via HTTP — no SDK needed, uses requests/aiohttp)
+aiohttp>=3.9

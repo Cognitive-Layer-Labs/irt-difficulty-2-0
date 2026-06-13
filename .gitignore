@@ -1,0 +1,24 @@
+# Data & model artifacts (large, regenerable)
+data/raw/
+data/processed/
+models/*.pkl
+models/*.pt
+models/*.joblib
+models/*.npy
+*.npy
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Experiment outputs (keep plots in git, ignore heavy intermediates)
+experiments/**/*.csv
+experiments/**/cache/
+!experiments/plots/*.png
+
+# OS
+.DS_Store
